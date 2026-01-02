@@ -39,7 +39,7 @@ A **3‑tier web application** designed to manage products and customer orders f
 * Automatic total calculation
 
 🔗 **Project Repository:**
-👉 [https://github.com/your-username/python_projects_grocery_webapp](https://github.com/your-username/python_projects_grocery_webapp)
+👉 https://riya-makwana.github.io/Grocery-Store-Management-System
 
 ---
 
@@ -85,7 +85,7 @@ To become a skilled **Full‑Stack Developer** and work on impactful software pr
 
 ## 📫 Connect With Me
 
-* GitHub: [https://github.com/your-username]([https://github.com/your-username](https://github.com/Riya-Makwana))
+* GitHub: https://github.com/Riya-Makwana
 
 ---
 
